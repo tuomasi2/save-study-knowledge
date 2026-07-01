@@ -1,0 +1,11 @@
+# 复制本文件为 config.ps1 并按需修改（config.ps1 已在 .gitignore 中，不会提交到 Git）
+
+# 笔记保存根目录（默认：桌面/学习笔记）
+$StudyNotesBasePath = Join-Path ([Environment]::GetFolderPath('Desktop')) '学习笔记'
+
+# 是否在归档后自动 git commit + push（默认关闭）
+$StudyNotesGitEnabled = $false
+
+# 远程仓库 URL（启用 Git 时必填），例如：
+# $StudyNotesRemoteUrl = 'https://github.com/yourname/your-notes-repo.git'
+$StudyNotesRemoteUrl = ''
